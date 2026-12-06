@@ -799,5 +799,8 @@
   },
   "fk_ACCHHSYJCTDHUTWA": {
     "base_price": 25900.0
+  },
+  "fk_ACCHT9Y5GWPQ4SM5": {
+    "base_price": 607.0
   }
 }
