@@ -822,6 +822,9 @@
     "base_price": 1999.0
   },
   "fk_ACCGRH9DJSV7GZCX": {
-    "base_price": 2299.0
+    "base_price": 2149.0
+  },
+  "amz_B0HTTZJ7TT": {
+    "base_price": 1799.0
   }
 }
