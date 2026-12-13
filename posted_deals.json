@@ -519,7 +519,7 @@
     "base_price": null
   },
   "amz_B0H2D5V4LG": {
-    "base_price": 6699.0
+    "base_price": 6599.0
   },
   "amz_B0DZCPM1NW": {
     "base_price": 1299.0
@@ -829,5 +829,14 @@
   },
   "amz_B0HTTTVSXV": {
     "base_price": 1799.0
+  },
+  "fk_ACCHS6UXZQ5TJZYA": {
+    "base_price": 19499.0
+  },
+  "amz_B0DZCRYG7R": {
+    "base_price": 1399.0
+  },
+  "amz_B0GVZ85TQ6": {
+    "base_price": 2999.0
   }
 }
